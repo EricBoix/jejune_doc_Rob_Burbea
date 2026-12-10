@@ -76,7 +76,7 @@ class Converter:
         )
 
         document = MarkdownToDocument(document_filename).get_document()
-        document.maximum_line_length = self.maximum_line_length
+        document.settings.maximum_line_length = self.maximum_line_length
         # On debugging purposes
         if False:
             PrintDocument(document).pages()
