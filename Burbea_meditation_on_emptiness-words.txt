@@ -15,12 +15,6 @@ meditators
 mettā
 nibbāna
 saṃsāra
-# Pali terms
-Amāra
-Catuḥśataka
-Nikāya
-Saṁyutta 
-Susimaparibbājakasutta
 # UK english
 heartfulness
 practise

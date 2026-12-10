@@ -6,7 +6,14 @@
             "description": "Words used by Rob Burbea in his retreat on emptiness",
             "addWords": true
         },
-        "Burbea_meditation_on_emptiness": true
+        "Burbea_meditation_on_emptiness": true,
+        "pali-words": {
+            "name": "pali",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/pali-cspell-dictionary.txt",
+            "description": "Words in pali",
+            "addWords": true
+        },
+        "pali": true
     },
     "[markdown]": {
         "editor.wordWrap": "bounded",
