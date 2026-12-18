@@ -1,18 +1,12 @@
 # Proper names
 Burbea
 Dharamseed
-Geshe
 Hermesamara
 Rinchen
 Ruth
 Sonam
-Tārā
 # Path related terms
-bodhicitta
 meditators
-mettā
-nibbāna
-saṃsāra
 # UK english
 heartfulness
 practise

@@ -16,11 +16,39 @@
         "pali": true,
         "buddhist-figures-words": {
             "name": "buddhist_figures",
-            "path": "${workspaceRoot}/../jejune_project/Dictionaries/buddhist_figures-words.txt",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/buddhist-figures-cspell-dictionary.txt",
             "description": "Names of famous Buddhist figures",
             "addWords": true
         },
-        "buddhist_figures": true
+        "buddhist_figures": true,
+        "sanskrit-words": {
+            "name": "sanskrit",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/sanskrit-cspell-dictionary.txt",
+            "description": "Words in sanskrit",
+            "addWords": true
+        },
+        "sanskrit": true,
+        "pali-and-sanskrit-words": {
+            "name": "pali_and_sanskrit",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/pali-and-sanskrit-cspell-dictionary.txt",
+            "description": "Words in both pali and sanskrit",
+            "addWords": true
+        },
+        "pali_and_sanskrit": true,
+        "buddhist-path-words": {
+            "name": "buddhist_path",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/buddhist-path-cspell-dictionary.txt",
+            "description": "Buddhist path terms (honorifics)",
+            "addWords": true
+        },
+        "buddhist_path": true,
+        "technical-words": {
+            "name": "technical",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/technical-cspell-dictionary.txt",
+            "description": "Technical terms",
+            "addWords": true
+        },
+        "technical": true
     },
     "[markdown]": {
         "editor.wordWrap": "bounded",
@@ -35,9 +63,4 @@
         "./**/venv",
         "./venv"
     ],
-    "cSpell.words": [
-        "toplevel",
-        "venv"
-    ],
-
 }
