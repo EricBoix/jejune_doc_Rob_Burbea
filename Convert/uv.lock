@@ -114,8 +114,8 @@ wheels = [
 
 [[package]]
 name = "pdf-to-markdown"
-version = "0.1.1.dev100+gc5ee70932"
-source = { git = "https://github.com/EricBoix/pdf-to-markdown.git#c5ee709328c009fd2d5a40c467978850cb1a4c94" }
+version = "0.1.1.dev127+g9ff0d3f70"
+source = { git = "https://github.com/EricBoix/pdf-to-markdown.git#9ff0d3f70fdfa07e065592dc1766c47d63537111" }
 dependencies = [
     { name = "mdutils" },
     { name = "nltk" },
