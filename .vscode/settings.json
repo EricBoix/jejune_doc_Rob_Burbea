@@ -13,7 +13,14 @@
             "description": "Words in pali",
             "addWords": true
         },
-        "pali": true
+        "pali": true,
+        "buddhist-figures-words": {
+            "name": "buddhist_figures",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/buddhist_figures-words.txt",
+            "description": "Names of famous Buddhist figures",
+            "addWords": true
+        },
+        "buddhist_figures": true
     },
     "[markdown]": {
         "editor.wordWrap": "bounded",
