@@ -79,7 +79,7 @@ jejune neo4j delete $RESULTS_DIR
 jejune neo4j stats --assert 0/0
 jejune graph extract $RESULTS_DIR \
   --load_markdown_document \
-  2010_01_20_-_Rob_Burbea_-_Meditation_on_emptiness_Retreat_-_Opening_talk_Orienting_and_relating_to_the_emptiness_retreat_-_local_converter.md \
+  2010_01_20_-_Rob_Burbea_-_Meditation_on_emptiness_Retreat_-_Opening_talk_Orienting_and_relating_to_the_emptiness_retreat_-_local_converter_annotated.md \
   --load_json_document \
   2010_01_20_-_Rob_Burbea_-_Meditation_on_emptiness_Retreat_-_Opening_talk_Orienting_and_relating_to_the_emptiness_retreat_-_Sentences_as_LangChain_Document.json
 jejune neo4j stats --assert 537/871
